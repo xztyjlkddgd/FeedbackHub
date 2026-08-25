@@ -5,6 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "workers:build": "opennextjs-cloudflare build",
+    "workers:deploy": "opennextjs-cloudflare build && wrangler deploy",
     "start": "next start",
     "typecheck": "tsc --noEmit"
   },
@@ -19,6 +21,8 @@
     "@types/node": "^22.15.0",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
+    "@opennextjs/cloudflare": "^1.20.2",
+    "wrangler": "^4.86.0",
     "typescript": "^5.8.0"
   }
 }
